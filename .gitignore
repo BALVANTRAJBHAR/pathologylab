@@ -1,0 +1,12 @@
+# Visual Studio
+bin/
+obj/
+
+pathology-report-system-7d03fb08c76.json
+client_secret_*.json
+
+# Secrets
+*.json
+
+# Logs
+*.log

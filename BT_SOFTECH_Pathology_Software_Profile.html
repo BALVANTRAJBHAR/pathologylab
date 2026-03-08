@@ -1,0 +1,169 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>BT SOFTECH - Pathology Software Profile</title>
+<style>
+ body { font-family: 'Times New Roman', serif; font-size: 12pt; color: #111; }
+ .header { width: 100%; border-bottom: 2px solid #1b4f72; padding-bottom: 10px; margin-bottom: 18px; }
+ .header-table { width: 100%; border-collapse: collapse; }
+ .brand { font-size: 20pt; font-weight: bold; color: #1b4f72; }
+ .sub { font-size: 11pt; color: #333; }
+ .section-title { font-size: 14pt; font-weight: bold; color: #1b4f72; margin-top: 18px; margin-bottom: 8px; }
+ .small { font-size: 10pt; color: #444; }
+ .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; background: #eaf2f8; color: #1b4f72; font-weight: bold; font-size: 10pt; }
+ .table { width: 100%; border-collapse: collapse; }
+ .table td, .table th { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+ .table th { background: #f4f6f7; }
+ .muted { color: #555; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <table class="header-table">
+    <tr>
+      <td style="width: 65%; vertical-align: top;">
+        <table style="border-collapse: collapse;">
+          <tr>
+            <td style="vertical-align: top; padding-right: 10px;">
+              <img alt="BT SOFTECH Logo" src="BT_SOFTECH_Logo1_250.png" style="height: 60px; width: auto;" />
+            </td>
+            <td style="vertical-align: top;">
+              <div class="brand">BT SOFTECH</div>
+              <div class="sub">Pathology / Lab Management Software</div>
+              <div class="small">Website: <b>https://btsoftech.com</b></div>
+              <div class="small">Contact: <b>+91 8874194178</b> | Email: <b>Officialbalvant@gmail.com</b></div>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td style="width: 35%; text-align: right; vertical-align: top;">
+        <div class="badge">QR: btsoftech.com</div><br/>
+        <img alt="QR" src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https%3A%2F%2Fbtsoftech.com" style="margin-top: 8px; border: 1px solid #ddd;" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div class="section-title">1) Software Overview</div>
+<div>
+  This Windows application is a pathology reporting system built on <b>C# WinForms</b> with <b>SQL Server</b> backend.
+  It supports patient registration, test selection (Master Test / Master Sub Test), result entry, and professional PDF report generation.
+</div>
+
+<div class="section-title">2) Key Modules / Screens</div>
+<table class="table">
+  <tr>
+    <th style="width: 25%;">Module</th>
+    <th style="width: 75%;">Details</th>
+  </tr>
+  <tr>
+    <td><b>Login</b></td>
+    <td>User authentication with role-based opening of MDI Parent (Admin / User). Logged-in username is shown in the application status area.</td>
+  </tr>
+  <tr>
+    <td><b>MDI Parent (Home)</b></td>
+    <td>
+      - Top-right status information: <b>Welcome User</b>, <b>Location</b> (free API), <b>Temperature</b> (free API), <b>Day Sr No</b>, <b>Report Count</b>.
+      <br/>- UI uses Times New Roman with colored indicators and symbols.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Patient Entry / Test Selection</b></td>
+    <td>
+      - Multi-selection of Master Tests and Master Sub Tests
+      <br/>- Dynamic investigation/sub-investigation controls
+      <br/>- WIDAL tests integrated in the same patient workflow
+    </td>
+  </tr>
+  <tr>
+    <td><b>Report PDF Generation</b></td>
+    <td>
+      - iTextSharp-based professional PDF generation
+      <br/>- Correct pagination with reserved header/footer spacing
+      <br/>- Prints tests grouped by Master Test and Sub-Investigation Header
+      <br/>- WIDAL section merged into the same PDF (single report file)
+    </td>
+  </tr>
+  <tr>
+    <td><b>REPORT Screen (New)</b></td>
+    <td>
+      - Professional search screen
+      <br/>- Search report by: <b>Bill No</b>, <b>Date Range</b>, <b>Patient Name</b>
+      <br/>- Result list in grid + <b>Download PDF</b> option
+      <br/>- Double click to generate/download PDF
+      <br/>- Async operations with professional progress indicator
+    </td>
+  </tr>
+  <tr>
+    <td><b>Masters</b></td>
+    <td>
+      - SI Header
+      <br/>- Unit Master
+      <br/>- Master Test / Master Sub Test
+      <br/>- Investigation / Sub Investigation
+    </td>
+  </tr>
+  <tr>
+    <td><b>User Management</b></td>
+    <td>Registration and user role management (Admin access).</td>
+  </tr>
+</table>
+
+<div class="section-title">3) Notable Features Implemented / Enhanced</div>
+<div>
+  <ol>
+    <li><b>Modern Home Status Display</b> (Welcome, location, temperature, day sr no, report count) with auto-refresh timer.</li>
+    <li><b>Location & Temperature Fetch</b> using free APIs:
+      <ul>
+        <li>IP Location: ip-api.com</li>
+        <li>Weather: open-meteo.com</li>
+      </ul>
+    </li>
+    <li><b>Safe Bill Number Allocation</b> using stored procedure (with fallback logic).</li>
+    <li><b>PDF Pagination & Layout</b> with reserved header/footer spaces and consistent spacing per page.</li>
+    <li><b>WIDAL Integration</b> into main PDF and correct saving logic for +VE/-VE type rows only.</li>
+    <li><b>Multi-selection Support</b> for tests and better mapping of sub-investigation results while saving.</li>
+    <li><b>Report Search & Download Form</b> with bill/date/name filters and PDF download option.</li>
+    <li><b>Performance Readiness</b>: recommended indexes / optimized query patterns.</li>
+  </ol>
+</div>
+
+<div class="section-title">4) Suggested Pricing (Recommendation)</div>
+<div>
+  Pricing depends on deployment scope, support, and customization. For a pathology lab reporting system with PDF reports, masters, role-based access, report search & download, and WIDAL integration:
+  <ul>
+    <li><b>Single Lab / Single PC License:</b> INR <b>35,000</b> to <b>60,000</b></li>
+    <li><b>Single Lab / Multi-PC LAN (2-5 PCs):</b> INR <b>75,000</b> to <b>1,50,000</b></li>
+    <li><b>Multi-Branch / Advanced Customization:</b> INR <b>2,00,000</b> to <b>5,00,000+</b></li>
+    <li><b>AMC / Support (optional):</b> 10% to 20% yearly of license cost</li>
+  </ul>
+  <div class="small muted">
+    Note: Exact price should consider on-site installation, training, number of users, printer/report template customization, and any integrations.
+  </div>
+</div>
+
+<div class="section-title">5) Deliverables</div>
+<div>
+  <ul>
+    <li>Installer / Setup package (optional)</li>
+    <li>User Manual / Training session (optional)</li>
+    <li>Support & Maintenance plan (optional)</li>
+  </ul>
+</div>
+
+<div class="section-title">6) Notes / Next Suggestions</div>
+<div>
+  <ul>
+    <li>Add <b>preview panel</b> in REPORT screen for selected report summary before downloading.</li>
+    <li>Add <b>Export to Excel</b> for report listing.</li>
+    <li>Add <b>Report re-print log</b> (who downloaded/printed and when) if required.</li>
+  </ul>
+</div>
+
+<div style="margin-top: 22px; border-top: 1px solid #ddd; padding-top: 10px;" class="small muted">
+  Document generated for BT SOFTECH.
+</div>
+
+</body>
+</html>
